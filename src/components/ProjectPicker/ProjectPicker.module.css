@@ -1,0 +1,27 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 480px;
+}
+.section { display: flex; flex-direction: column; gap: 8px; }
+.label { font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); }
+.chips { display: flex; flex-wrap: wrap; gap: 7px; }
+.chip { display: flex; align-items: center; gap: 7px; padding: 7px 14px; border-radius: var(--radius-pill); border: 1px solid var(--border); background: var(--bg2); color: var(--muted); font-size: 13px; font-weight: 600; font-family: var(--font); transition: all 0.15s; cursor: pointer; }
+.chip:not(:disabled):hover { border-color: var(--border2); color: var(--text); }
+.chipSel { color: var(--text); background: var(--bg3); }
+.chipAdd { color: var(--dim); border-style: dashed; }
+.chipAdd:hover { color: var(--muted) !important; }
+.dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.taskChip { padding: 5px 12px; border-radius: var(--radius-pill); border: 1px solid var(--border); background: var(--bg2); color: var(--muted); font-size: 12px; font-family: var(--mono); transition: all 0.15s; cursor: pointer; }
+.taskChip:not(:disabled):hover { border-color: var(--border2); color: var(--text); }
+.taskChipSel { border-color: var(--border2); color: var(--text); background: var(--bg3); }
+.taskChipAdd { color: var(--dim); border-style: dashed; }
+.taskChipAdd:hover { color: var(--muted) !important; }
+.inlineForm { display: flex; align-items: center; gap: 5px; }
+.inlineInput { background: var(--bg3); border: 1px solid var(--border2); border-radius: var(--radius-pill); color: var(--text); font-size: 12px; font-family: var(--font); padding: 5px 12px; width: 140px; outline: none; }
+.inlineInput:focus { border-color: var(--c0); }
+.inlineOk, .inlineCancel { width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--border); background: var(--bg2); color: var(--muted); font-size: 13px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.15s; }
+.inlineOk:hover { background: var(--c0); color: #fff; border-color: var(--c0); }
+.inlineCancel:hover { color: var(--text); border-color: var(--border2); }

@@ -1,0 +1,28 @@
+.wrap { display: flex; flex-direction: column; gap: 1.5rem; width: 100%; max-width: 560px; animation: fadeIn 0.2s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+.summaryRow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.summaryCard { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; }
+.summaryVal { font-family: var(--mono); font-size: 18px; font-weight: 500; color: var(--text); }
+.summaryLbl { font-size: 11px; color: var(--dim); text-transform: uppercase; letter-spacing: 0.06em; }
+.section { display: flex; flex-direction: column; gap: 10px; }
+.sectionLabel { font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); }
+.projectBars { display: flex; flex-direction: column; gap: 10px; }
+.barRow { display: flex; flex-direction: column; gap: 5px; }
+.barLabel { display: flex; align-items: center; gap: 8px; }
+.barDot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.barName { font-size: 13px; color: var(--text); flex: 1; }
+.barTime { font-size: 12px; font-family: var(--mono); color: var(--muted); }
+.barTrack { height: 4px; background: var(--bg3); border-radius: 4px; overflow: hidden; }
+.barFill { height: 100%; border-radius: 4px; transition: width 0.4s ease; }
+.dayGroup { display: flex; flex-direction: column; gap: 6px; }
+.dayHeader { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--border); margin-bottom: 2px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.dayTotal { font-family: var(--mono); font-size: 12px; color: var(--dim); }
+.sessionRow { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--bg2); border: 1px solid var(--border); }
+.sessColor { width: 3px; height: 34px; border-radius: 2px; flex-shrink: 0; }
+.sessMeta { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.sessProj { font-size: 11px; color: var(--muted); }
+.sessTask { font-size: 13px; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sessTime { font-size: 11px; font-family: var(--mono); color: var(--dim); flex-shrink: 0; }
+.sessDur { font-family: var(--mono); font-size: 12px; color: var(--muted); flex-shrink: 0; min-width: 60px; text-align: right; }
+.empty { text-align: center; padding: 2rem 1rem; color: var(--dim); font-size: 13px; }
+@media (max-width: 480px) { .summaryRow { grid-template-columns: 1fr 1fr; } .summaryCard:last-child { grid-column: span 2; } }
